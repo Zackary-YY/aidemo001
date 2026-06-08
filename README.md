@@ -11,7 +11,7 @@ Simple AI project with backend and frontend.
 
 1. Clone the repo
 ```
-git clone https://github.com/YOUR_USERNAME/aidemo001.git
+git clone [https://github.com/Zackary-YY/aidemo001.git](https://github.com/Zackary-YY/aidemo001/)
 cd aidemo001
 ```
 
