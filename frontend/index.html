@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Coder – Ollama Multi Chat</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark-dimmed.min.css" id="hljs-theme" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div class="app-wrapper">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <button id="new-chat-btn" class="btn-new">+ New Chat</button>
+        <button id="toggle-sidebar" class="btn-toggle">←</button>
+      </div>
+      <div class="chat-list" id="chat-list"></div>
+      <div class="sidebar-footer">
+        <div class="theme-toggle">
+          <button data-theme="dark" class="theme-btn active">Dark</button>
+          <button data-theme="light" class="theme-btn">Light</button>
+          <button data-theme="eye" class="theme-btn">Eye Protect</button>
+        </div>
+        <div class="status">Ollama • Multi-model</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="app-header">
+        <button id="menu-toggle" class="btn-menu">☰</button>
+        <div class="header-content">
+          <h1 id="current-chat-title">AI Coder <span class="emoji">🛠️</span></h1>
+          <select id="model-select">
+            <option value="codellama:7b">codellama:7b (default)</option>
+          </select>
+        </div>
+      </header>
+
+      <main class="chat-container" id="chat-container"></main>
+
+      <footer class="input-area">
+        <form id="chat-form">
+          <textarea id="user-input" placeholder="Ask anything... (Shift+Enter = new line)" rows="1" autocomplete="off"></textarea>
+          <button type="submit" title="Send (Enter)">➤</button>
+        </form>
+        <div class="hint">Enter to send • Shift+Enter for new line</div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
