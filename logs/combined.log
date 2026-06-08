@@ -1,0 +1,61 @@
+2026-02-09 02:36:58 INFO  Server running → http://localhost:3003
+2026-02-09 02:38:08  HTTP  GET / 200 6ms
+2026-02-09 02:38:08  HTTP  GET /style.css 200 4ms
+2026-02-09 02:38:08  HTTP  GET /app.js 200 2ms
+2026-02-09 02:38:29  HTTP  GET /favicon.ico 404 3ms
+2026-02-09 02:38:29  HTTP  GET /api/models 200 36ms
+2026-02-09 02:39:48 INFO  Chat request | model: codellama:7b | msg: back, i am,!
+
+and you are my super-programmer with total 200 years exp...
+2026-02-09 02:51:48  HTTP  POST /api/chat 200 719232ms
+2026-02-10 11:22:00 INFO  Server running → http://localhost:3003
+2026-02-10 11:22:17 INFO  Server running → http://localhost:3002
+2026-02-10 11:22:48  HTTP  GET / 200 11ms
+2026-02-10 11:22:48  HTTP  GET /style.css 200 4ms
+2026-02-10 11:22:48  HTTP  GET /app.js 200 7ms
+2026-02-10 11:22:48  HTTP  GET /favicon.ico 404 5ms
+2026-02-10 11:22:48  HTTP  GET /api/models 200 50ms
+2026-02-10 11:22:51 INFO  Chat request | model: codellama:7b | msg: tetsing...
+2026-02-10 11:25:49  HTTP  POST /api/chat 200 178118ms
+2026-03-01 13:54:59 INFO  Server running → http://localhost:3002
+2026-03-01 14:16:16 INFO  Server running → http://localhost:3002
+2026-03-01 14:16:32  HTTP  GET / 200 28ms
+2026-03-01 14:16:32  HTTP  GET /style.css 200 2ms
+2026-03-01 14:16:32  HTTP  GET /app.js 200 2ms
+2026-03-01 14:16:32  HTTP  GET /api/models 200 34ms
+2026-03-01 14:16:32  HTTP  GET /favicon.ico 404 2ms
+2026-03-01 14:16:38 INFO  Chat request | model: codellama:7b | msg: tesing...
+2026-03-01 14:17:58  HTTP  POST /api/chat 200 79440ms
+2026-03-01 14:56:12 INFO  Server running → http://localhost:3002
+2026-03-01 14:56:30  HTTP  GET / 200 14ms
+2026-03-01 14:56:30  HTTP  GET /style.css 200 3ms
+2026-03-01 14:56:30  HTTP  GET /app.js 200 4ms
+2026-03-01 14:56:30  HTTP  GET /api/models 304 44ms
+2026-03-01 14:57:22 INFO  Chat request | model: codellama:7b | msg: 你好...
+2026-03-01 14:57:27 INFO  Server running → http://localhost:3002
+2026-03-01 14:57:31  HTTP  GET / 304 12ms
+2026-03-01 14:57:31  HTTP  GET /style.css 304 2ms
+2026-03-01 14:57:31  HTTP  GET /app.js 304 2ms
+2026-03-01 14:57:31  HTTP  GET /api/models 304 62ms
+2026-03-01 14:57:36 INFO  Chat request | model: codellama:7b | msg: hello...
+2026-03-09 16:30:13 INFO  Server running → http://localhost:3002
+2026-03-09 16:30:17  HTTP  GET / 200 12ms
+2026-03-09 16:30:17  HTTP  GET /style.css 200 2ms
+2026-03-09 16:30:17  HTTP  GET /app.js 200 2ms
+2026-03-09 16:30:22  HTTP  GET /favicon.ico 404 7ms
+2026-03-09 16:30:22  HTTP  GET /api/models 200 31ms
+2026-03-09 16:30:30 INFO  Chat request | model: codellama:7b | msg: hello...
+2026-03-09 16:31:26 INFO  Chat request | model: codellama:7b | msg: testing, not need asnwer me...
+2026-03-09 16:32:54  HTTP  POST /api/chat 200 87254ms
+2026-03-09 16:40:33 INFO  Server running → http://localhost:3002
+2026-03-09 16:40:34  HTTP  GET / 200 7ms
+2026-03-09 16:40:34  HTTP  GET /style.css 304 2ms
+2026-03-09 16:40:34  HTTP  GET /app.js 200 2ms
+2026-03-09 16:40:35  HTTP  GET /api/models 304 24ms
+2026-06-08 02:31:59 INFO  Server running → http://localhost:3002
+2026-06-08 02:32:03  HTTP  GET / 200 13ms
+2026-06-08 02:32:03  HTTP  GET /style.css 200 5ms
+2026-06-08 02:32:03  HTTP  GET /app.js 200 6ms
+2026-06-08 02:32:04  HTTP  GET /api/models 200 40ms
+2026-06-08 02:32:07 INFO  Chat request | model: codellama:7b | msg: hi...
+2026-06-08 02:32:37  HTTP  POST /api/chat 200 29873ms
